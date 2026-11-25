@@ -1,0 +1,25 @@
+{
+ "scenes": {
+  "hero": {
+   "thumb_rotation": 20,
+   "views": {"hero": {"direction": [0.72, -0.62, -0.5], "up": [0, 0, 1]}}
+  },
+  "ortho": {
+   "thumb_rotation": 0,
+   "views": {
+    "side": {"direction": [1, 0, 0], "up": [0, 0, 1]},
+    "top": {"direction": [0, 0, -1], "up": [1, 0, 0]}
+   }
+  },
+  "lifted": {
+   "only": "lifted",
+   "lift": 70,
+   "views": {"side": {"direction": [1, 0, 0], "up": [0, 0, 1]}}
+  },
+  "thumb_out": {
+   "only": "thumb",
+   "thumb_rotation": 90,
+   "views": {"top": {"direction": [0, 0, -1], "up": [1, 0, 0]}}
+  }
+ }
+}
