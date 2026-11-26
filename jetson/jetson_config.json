@@ -1,0 +1,19 @@
+{
+ "scenes": {
+  "full": {
+   "groups": ["base", "board", "io", "module", "underside"],
+   "views": {
+    "hero": {"direction": [0.62, 0.85, -0.72], "up": [0, 0, 1]},
+    "front": {"direction": [0, 1, 0], "up": [0, 0, 1]},
+    "top": {"direction": [0, 0, -1], "up": [0, 1, 0]},
+    "left": {"direction": [1, 0, 0], "up": [0, 0, 1]}
+   }
+  },
+  "bare": {
+   "groups": ["board", "io", "module", "underside"],
+   "views": {
+    "bottom": {"direction": [0, 0, 1], "up": [0, 1, 0]}
+   }
+  }
+ }
+}
