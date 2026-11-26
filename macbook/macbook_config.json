@@ -1,0 +1,25 @@
+{
+ "scenes": {
+  "open": {
+   "open_angle": 115,
+   "views": {
+    "hero": {"direction": [0.62, 1, -0.62], "up": [0, 0, 1]}
+   }
+  },
+  "square": {
+   "open_angle": 90,
+   "views": {
+    "front": {"direction": [0, 1, 0], "up": [0, 0, 1]},
+    "top": {"direction": [0, 0, -1], "up": [0, 1, 0]},
+    "left": {"direction": [1, 0, 0], "up": [0, 0, 1]}
+   }
+  },
+  "closed": {
+   "open_angle": 0,
+   "views": {
+    "left": {"direction": [1, 0, 0], "up": [0, 0, 1]},
+    "right": {"direction": [-1, 0, 0], "up": [0, 0, 1]}
+   }
+  }
+ }
+}
